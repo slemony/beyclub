@@ -46,7 +46,7 @@
       "buy": "maybe"
     },
     "BX-16": {
-      "tier": "C+",
+      "tier": "C",
       "buy": "no"
     },
     "BX-17": {
@@ -62,7 +62,7 @@
       "buy": "maybe"
     },
     "BX-21": {
-      "tier": "B",
+      "tier": "C+",
       "buy": "maybe"
     },
     "BX-22": {
@@ -74,8 +74,8 @@
       "buy": "yes"
     },
     "BX-24": {
-      "tier": "C+",
-      "buy": "maybe"
+      "tier": "C",
+      "buy": "no"
     },
     "BX-26": {
       "tier": "C+",
@@ -110,7 +110,7 @@
       "buy": "no"
     },
     "BX-38": {
-      "tier": "B",
+      "tier": "C+",
       "buy": "no"
     },
     "BX-39": {
@@ -123,7 +123,7 @@
     },
     "BX-45": {
       "tier": "B+",
-      "buy": "no"
+      "buy": "maybe"
     },
     "BX-46": {
       "tier": "B",
@@ -203,7 +203,7 @@
     },
     "CX-02": {
       "tier": "C+",
-      "buy": "no"
+      "buy": "maybe"
     },
     "CX-03": {
       "tier": "C+",
@@ -242,23 +242,23 @@
       "buy": "maybe"
     },
     "CX-12": {
-      "tier": "B+",
+      "tier": "B",
       "buy": "no"
     },
     "CX-13": {
-      "tier": "B+",
+      "tier": "A",
       "buy": "maybe"
     },
     "CX-14": {
-      "tier": "B",
+      "tier": "B+",
       "buy": "maybe"
     },
     "CX-15": {
-      "tier": "B",
-      "buy": "no"
+      "tier": "B+",
+      "buy": "maybe"
     },
     "CX-16": {
-      "tier": "B+",
+      "tier": "A",
       "buy": "maybe"
     },
     "CX-17": {
@@ -271,7 +271,7 @@
     },
     "UX-01": {
       "tier": "A",
-      "buy": "maybe"
+      "buy": "yes"
     },
     "UX-02": {
       "tier": "C",
