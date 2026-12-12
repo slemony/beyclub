@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-05T09:57:03.630Z",
+  "fetchedAt": "2026-12-12T16:14:05.682Z",
   "source": {
     "name": "BBXHub",
     "url": "https://bbxhub.net/",
     "upstream": "WBO Winning Combinations at Organized Events, plus German Blader League",
     "upstreamUrl": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
     "coverage": {
-      "events": 4264,
-      "combos": 42737
+      "events": 4329,
+      "combos": 43193
     },
     "windows": {
       "allTime": {
         "from": null,
         "to": null,
-        "events": 4264,
-        "combos": 42737
+        "events": 4329,
+        "combos": 43193
       },
       "recent90": {
-        "from": "2026-09-03",
-        "to": "2026-12-02",
-        "events": 149,
-        "combos": 1304
+        "from": "2026-09-09",
+        "to": "2026-12-08",
+        "events": 119,
+        "combos": 1025
       }
     }
   },
@@ -30,21 +30,21 @@
       "key": "1-60",
       "name": "1-60",
       "allTime": 8644,
-      "recent90": 353
+      "recent90": 287
     },
     {
       "cat": "ratchet",
       "key": "9-60",
       "name": "9-60",
       "allTime": 8102,
-      "recent90": 261
+      "recent90": 204
     },
     {
       "cat": "blade",
       "key": "魔導神杖",
       "name": "WizardRod",
       "allTime": 6776,
-      "recent90": 280,
+      "recent90": 229,
       "firsts": 2330,
       "topRatchet": "1-60",
       "topBit": "H"
@@ -54,35 +54,35 @@
       "key": "3-60",
       "name": "3-60",
       "allTime": 5587,
-      "recent90": 135
+      "recent90": 103
     },
     {
       "cat": "bit",
       "key": "R",
       "name": "Rush",
       "allTime": 5250,
-      "recent90": 157
+      "recent90": 125
     },
     {
       "cat": "bit",
       "key": "H",
       "name": "Hexa",
       "allTime": 5154,
-      "recent90": 236
+      "recent90": 194
     },
     {
       "cat": "bit",
       "key": "LR",
       "name": "Low Rush",
       "allTime": 4941,
-      "recent90": 172
+      "recent90": 139
     },
     {
       "cat": "blade",
       "key": "鮫鯊狂鱗",
       "name": "SharkScale",
       "allTime": 4680,
-      "recent90": 281,
+      "recent90": 223,
       "firsts": 1669,
       "topRatchet": "1-70",
       "topBit": "LR"
@@ -92,14 +92,14 @@
       "key": "5-60",
       "name": "5-60",
       "allTime": 3336,
-      "recent90": 44
+      "recent90": 34
     },
     {
       "cat": "blade",
       "key": "鳳凰飛翼",
       "name": "PhoenixWing",
       "allTime": 3306,
-      "recent90": 35,
+      "recent90": 28,
       "firsts": 1055,
       "topRatchet": "3-60",
       "topBit": "R"
@@ -109,14 +109,14 @@
       "key": "FB",
       "name": "Free Ball",
       "allTime": 2786,
-      "recent90": 157
+      "recent90": 117
     },
     {
       "cat": "blade",
       "key": "蒼穹龍騎士",
       "name": "CobaltDragoon",
       "allTime": 2775,
-      "recent90": 68,
+      "recent90": 53,
       "firsts": 919,
       "topRatchet": "5-60",
       "topBit": "E"
@@ -126,42 +126,42 @@
       "key": "K",
       "name": "Kick",
       "allTime": 2771,
-      "recent90": 127
+      "recent90": 98
     },
     {
       "cat": "bit",
       "key": "E",
       "name": "Elevate",
       "allTime": 2687,
-      "recent90": 86
+      "recent90": 65
     },
     {
       "cat": "ratchet",
       "key": "7-60",
       "name": "7-60",
       "allTime": 2605,
-      "recent90": 96
+      "recent90": 77
     },
     {
       "cat": "bit",
       "key": "B",
       "name": "Ball",
       "allTime": 2395,
-      "recent90": 26
+      "recent90": 21
     },
     {
       "cat": "bit",
       "key": "L",
       "name": "Level",
       "allTime": 2325,
-      "recent90": 67
+      "recent90": 50
     },
     {
       "cat": "blade",
       "key": "空力天馬",
       "name": "AeroPegasus",
       "allTime": 2181,
-      "recent90": 93,
+      "recent90": 70,
       "firsts": 785,
       "topRatchet": "1-60",
       "topBit": "R"
@@ -171,7 +171,7 @@
       "key": "飛龍懸浮",
       "name": "WyvernHover",
       "allTime": 1973,
-      "recent90": 77,
+      "recent90": 60,
       "firsts": 642,
       "topRatchet": "9-60",
       "topBit": "K"
@@ -181,14 +181,14 @@
       "key": "1-70",
       "name": "1-70",
       "allTime": 1946,
-      "recent90": 96
+      "recent90": 80
     },
     {
       "cat": "blade",
       "key": "霜輝銀狼",
       "name": "SilverWolf",
       "allTime": 1834,
-      "recent90": 59,
+      "recent90": 46,
       "firsts": 571,
       "topRatchet": "9-60",
       "topBit": "FB"
@@ -198,14 +198,14 @@
       "key": "P",
       "name": "Point",
       "allTime": 1523,
-      "recent90": 11
+      "recent90": 9
     },
     {
       "cat": "blade",
       "key": "暴龍霸擊",
       "name": "TyrannoBeat",
       "allTime": 1242,
-      "recent90": 9,
+      "recent90": 7,
       "firsts": 384,
       "topRatchet": "1-60",
       "topBit": "R"
@@ -215,35 +215,35 @@
       "key": "1-50",
       "name": "1-50",
       "allTime": 985,
-      "recent90": 77
+      "recent90": 55
     },
     {
       "cat": "assist",
       "key": "輔助H",
       "name": "Heavy",
       "allTime": 929,
-      "recent90": 37
+      "recent90": 36
     },
     {
       "cat": "bit",
       "key": "LO",
       "name": "Low Orb",
       "allTime": 917,
-      "recent90": 29
+      "recent90": 25
     },
     {
       "cat": "bit",
       "key": "T",
       "name": "Taper",
       "allTime": 861,
-      "recent90": 8
+      "recent90": 5
     },
     {
       "cat": "blade",
       "key": "隕星龍騎士",
       "name": "MeteorDragoon",
       "allTime": 759,
-      "recent90": 51,
+      "recent90": 38,
       "firsts": 257,
       "topRatchet": "7-60",
       "topBit": "L"
@@ -253,35 +253,35 @@
       "key": "7-70",
       "name": "7-70",
       "allTime": 755,
-      "recent90": 33
+      "recent90": 29
     },
     {
       "cat": "ratchet",
       "key": "6-60",
       "name": "6-60",
       "allTime": 739,
-      "recent90": 19
+      "recent90": 13
     },
     {
       "cat": "ratchet",
       "key": "9-70",
       "name": "9-70",
       "allTime": 728,
-      "recent90": 34
+      "recent90": 26
     },
     {
       "cat": "bit",
       "key": "LF",
       "name": "Low Flat",
       "allTime": 722,
-      "recent90": 4
+      "recent90": 3
     },
     {
       "cat": "blade",
       "key": "魔像奇岩",
       "name": "GolemRock",
       "allTime": 650,
-      "recent90": 21,
+      "recent90": 16,
       "firsts": 183,
       "topRatchet": "9-60",
       "topBit": "H"
@@ -301,7 +301,7 @@
       "key": "蒼龍爆刃",
       "name": "DranBuster",
       "allTime": 589,
-      "recent90": 5,
+      "recent90": 4,
       "firsts": 186,
       "topRatchet": "1-60",
       "topBit": "LF"
@@ -311,14 +311,14 @@
       "key": "4-50",
       "name": "4-50",
       "allTime": 587,
-      "recent90": 12
+      "recent90": 11
     },
     {
       "cat": "blade",
       "key": "鮫鯊鋒鰭",
       "name": "SharkEdge",
       "allTime": 578,
-      "recent90": 5,
+      "recent90": 4,
       "firsts": 169,
       "topRatchet": "3-60",
       "topBit": "LF"
@@ -328,21 +328,21 @@
       "key": "J",
       "name": "Jolt",
       "allTime": 552,
-      "recent90": 31
+      "recent90": 23
     },
     {
       "cat": "bit",
       "key": "W",
       "name": "Wedge",
       "allTime": 530,
-      "recent90": 16
+      "recent90": 13
     },
     {
       "cat": "blade",
       "key": "惡魔紅鐮",
       "name": "HellsScythe",
       "allTime": 488,
-      "recent90": 3,
+      "recent90": 2,
       "firsts": 147,
       "topRatchet": "9-60",
       "topBit": "B"
@@ -383,7 +383,7 @@
       "key": "天馬爆擊",
       "name": "PegasusBlast Wheel",
       "allTime": 385,
-      "recent90": 14,
+      "recent90": 12,
       "firsts": 47,
       "topRatchet": "9-60",
       "topBit": "H"
@@ -393,14 +393,14 @@
       "key": "輔助W",
       "name": "Wheel",
       "allTime": 380,
-      "recent90": 18
+      "recent90": 17
     },
     {
       "cat": "blade",
       "key": "衝擊龍神",
       "name": "ImpactDrake",
       "allTime": 344,
-      "recent90": 2,
+      "recent90": 1,
       "firsts": 103,
       "topRatchet": "9-60",
       "topBit": "LR"
@@ -410,14 +410,14 @@
       "key": "UN",
       "name": "Under Needle",
       "allTime": 343,
-      "recent90": 11
+      "recent90": 7
     },
     {
       "cat": "blade",
       "key": "蒼龍神劍",
       "name": "DranSword",
       "allTime": 318,
-      "recent90": 4,
+      "recent90": 2,
       "firsts": 96,
       "topRatchet": "3-60",
       "topBit": "F"
@@ -427,7 +427,7 @@
       "key": "蒼龍突擊",
       "name": "DranStrike",
       "allTime": 312,
-      "recent90": 38,
+      "recent90": 26,
       "firsts": 109,
       "topRatchet": "3-60",
       "topBit": "K"
@@ -447,14 +447,14 @@
       "key": "3-70",
       "name": "3-70",
       "allTime": 298,
-      "recent90": 8
+      "recent90": 7
     },
     {
       "cat": "blade",
       "key": "時鐘幻象",
       "name": "ClockMirage",
       "allTime": 293,
-      "recent90": 14,
+      "recent90": 12,
       "firsts": 88,
       "topRatchet": "4-55",
       "topBit": "LO"
@@ -464,21 +464,21 @@
       "key": "U",
       "name": "Unite",
       "allTime": 291,
-      "recent90": 15
+      "recent90": 13
     },
     {
       "cat": "ratchet",
       "key": "3-80",
       "name": "3-80",
       "allTime": 277,
-      "recent90": 1
+      "recent90": 0
     },
     {
       "cat": "blade",
       "key": "幻獸刺心",
       "name": "UnicornSting",
       "allTime": 268,
-      "recent90": 3,
+      "recent90": 2,
       "firsts": 76,
       "topRatchet": "9-60",
       "topBit": "B"
@@ -495,7 +495,7 @@
       "key": "NR",
       "name": "Narrow",
       "allTime": 243,
-      "recent90": 85
+      "recent90": 65
     },
     {
       "cat": "blade",
@@ -512,21 +512,21 @@
       "key": "1-80",
       "name": "1-80",
       "allTime": 239,
-      "recent90": 7
+      "recent90": 6
     },
     {
       "cat": "bit",
       "key": "RA",
       "name": "Rubber Accel",
       "allTime": 235,
-      "recent90": 10
+      "recent90": 7
     },
     {
       "cat": "blade",
       "key": "古屍詛咒",
       "name": "MummyCurse",
       "allTime": 228,
-      "recent90": 10,
+      "recent90": 7,
       "firsts": 77,
       "topRatchet": "1-60",
       "topBit": "H"
@@ -536,7 +536,7 @@
       "key": "武士星劍",
       "name": "SamuraiSaber",
       "allTime": 223,
-      "recent90": 4,
+      "recent90": 3,
       "firsts": 58,
       "topRatchet": "9-60",
       "topBit": "L"
@@ -546,14 +546,14 @@
       "key": "4-55",
       "name": "4-55",
       "allTime": 222,
-      "recent90": 9
+      "recent90": 7
     },
     {
       "cat": "blade",
       "key": "武士魂斬",
       "name": "SamuraiCalibur",
       "allTime": 198,
-      "recent90": 6,
+      "recent90": 5,
       "firsts": 55,
       "topRatchet": "1-60",
       "topBit": "B"
@@ -563,7 +563,7 @@
       "key": "暴龍咆哮",
       "name": "TyrannoRoar",
       "allTime": 193,
-      "recent90": 2,
+      "recent90": 1,
       "firsts": 52,
       "topRatchet": "3-60",
       "topBit": "R"
@@ -590,7 +590,7 @@
       "key": "魔導幻箭",
       "name": "WizardArrow",
       "allTime": 150,
-      "recent90": 2,
+      "recent90": 0,
       "firsts": 34,
       "topRatchet": "4-80",
       "topBit": "B"
@@ -624,7 +624,7 @@
       "key": "C",
       "name": "Cyclone",
       "allTime": 142,
-      "recent90": 0
+      "recent90": 1
     },
     {
       "cat": "assist",
@@ -645,7 +645,7 @@
       "key": "7-55",
       "name": "7-55",
       "allTime": 127,
-      "recent90": 8
+      "recent90": 7
     },
     {
       "cat": "bit",
@@ -679,7 +679,7 @@
       "key": "GP",
       "name": "Gear Point",
       "allTime": 119,
-      "recent90": 3
+      "recent90": 2
     },
     {
       "cat": "assist",
@@ -700,7 +700,7 @@
       "key": "赫燃天鳳",
       "name": "CrimsonGaruda",
       "allTime": 95,
-      "recent90": 2,
+      "recent90": 1,
       "firsts": 26,
       "topRatchet": "1-60",
       "topBit": "K"
@@ -717,14 +717,14 @@
       "key": "UF",
       "name": "Under Flat",
       "allTime": 94,
-      "recent90": 0
+      "recent90": 1
     },
     {
       "cat": "blade",
       "key": "王蛇鞭尾",
       "name": "ViperTail",
       "allTime": 84,
-      "recent90": 1,
+      "recent90": 0,
       "firsts": 18,
       "topRatchet": "3-60",
       "topBit": "T"
@@ -741,21 +741,21 @@
       "key": "HT",
       "name": "High Taper",
       "allTime": 82,
-      "recent90": 2
+      "recent90": 1
     },
     {
       "cat": "bit",
       "key": "Z",
       "name": "Zap",
       "allTime": 81,
-      "recent90": 3
+      "recent90": 2
     },
     {
       "cat": "blade",
       "key": "騎士長槍",
       "name": "KnightLance",
       "allTime": 80,
-      "recent90": 2,
+      "recent90": 1,
       "firsts": 30,
       "topRatchet": "3-60",
       "topBit": "T"
@@ -765,21 +765,21 @@
       "key": "D",
       "name": "Dot",
       "allTime": 79,
-      "recent90": 4
+      "recent90": 3
     },
     {
       "cat": "ratchet",
       "key": "0-60",
       "name": "0-60",
       "allTime": 74,
-      "recent90": 5
+      "recent90": 3
     },
     {
       "cat": "ratchet",
       "key": "2-60",
       "name": "2-60",
       "allTime": 73,
-      "recent90": 0
+      "recent90": 1
     },
     {
       "cat": "bit",
@@ -793,7 +793,7 @@
       "key": "鳳凰尾翼",
       "name": "PhoenixRudder",
       "allTime": 66,
-      "recent90": 3,
+      "recent90": 2,
       "firsts": 23,
       "topRatchet": "9-60",
       "topBit": "H"
@@ -810,7 +810,7 @@
       "key": "6-70",
       "name": "6-70",
       "allTime": 65,
-      "recent90": 4
+      "recent90": 3
     },
     {
       "cat": "ratchet",
@@ -824,7 +824,7 @@
       "key": "雄獅巔峰",
       "name": "LeonCrest",
       "allTime": 63,
-      "recent90": 2,
+      "recent90": 1,
       "firsts": 20,
       "topRatchet": "7-60",
       "topBit": "H"
@@ -844,7 +844,7 @@
       "key": "GB",
       "name": "Gear Ball",
       "allTime": 62,
-      "recent90": 1
+      "recent90": 0
     },
     {
       "cat": "assist",
@@ -858,21 +858,21 @@
       "key": "BS",
       "name": "Bound Spike",
       "allTime": 59,
-      "recent90": 5
+      "recent90": 3
     },
     {
       "cat": "bit",
       "key": "FF",
       "name": "Free Flat",
       "allTime": 59,
-      "recent90": 9
+      "recent90": 4
     },
     {
       "cat": "blade",
       "key": "大蛇簇擁",
       "name": "OrochiCluster",
       "allTime": 55,
-      "recent90": 2,
+      "recent90": 1,
       "firsts": 10,
       "topRatchet": "7-60",
       "topBit": "K"
@@ -882,7 +882,7 @@
       "key": "獨角極變",
       "name": "UnicornDelta PeakHeavy",
       "allTime": 55,
-      "recent90": 3,
+      "recent90": 1,
       "firsts": 16,
       "topRatchet": "3-60",
       "topBit": "K"
@@ -902,14 +902,14 @@
       "key": "5-50",
       "name": "5-50",
       "allTime": 53,
-      "recent90": 14
+      "recent90": 8
     },
     {
       "cat": "blade",
       "key": "雷霆天龍",
       "name": "Lightning L-Drago",
       "allTime": 52,
-      "recent90": 1,
+      "recent90": 0,
       "firsts": 20,
       "topRatchet": "7-60",
       "topBit": "L"
@@ -936,7 +936,7 @@
       "key": "柯博文",
       "name": "Optimus Primal",
       "allTime": 50,
-      "recent90": 1,
+      "recent90": 0,
       "firsts": 13,
       "topRatchet": "1-60",
       "topBit": "LF"
@@ -960,7 +960,7 @@
       "key": "8-70",
       "name": "8-70",
       "allTime": 46,
-      "recent90": 2
+      "recent90": 1
     },
     {
       "cat": "blade",
@@ -1116,7 +1116,7 @@
       "key": "I",
       "name": "Ignition",
       "allTime": 30,
-      "recent90": 1
+      "recent90": 0
     },
     {
       "cat": "blade",
@@ -1173,7 +1173,7 @@
       "key": "惡魔幽冥",
       "name": "HellsNether",
       "allTime": 26,
-      "recent90": 19,
+      "recent90": 15,
       "firsts": 10,
       "topBit": "K",
       "topRatchet": "5-70"
@@ -1200,7 +1200,7 @@
       "key": "邪神狂怒",
       "name": "RagnaRage FlowHeavy",
       "allTime": 25,
-      "recent90": 3,
+      "recent90": 2,
       "firsts": 6,
       "topRatchet": "9-60",
       "topBit": "K"
@@ -1210,7 +1210,7 @@
       "key": "M",
       "name": "Merge",
       "allTime": 25,
-      "recent90": 2
+      "recent90": 3
     },
     {
       "cat": "assist",
@@ -1224,7 +1224,7 @@
       "key": "輔助T",
       "name": "Turn",
       "allTime": 25,
-      "recent90": 2
+      "recent90": 1
     },
     {
       "cat": "bit",
@@ -2418,6 +2418,10 @@
     },
     {
       "name": "Knife Shinobi",
+      "count": 0
+    },
+    {
+      "name": "Lightning L-Drago (Rapid-Hit Type)",
       "count": 0
     },
     {
